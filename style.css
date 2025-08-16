@@ -1,0 +1,405 @@
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f0f0f0;
+    color: #1c1c1c;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.main-container {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+}
+
+.left-sidebar {
+    width: 800px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.right-sidebar {
+    width: 500px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* General Card and Section Styles */
+.navbar, .profile-section, .projects-section, .card {
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Navigation Bar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-icons i, .social-icons i {
+    margin-right: 15px;
+    font-size: 1.2em;
+    color: #888;
+    cursor: pointer;
+}
+
+.email-me-nav {
+    background-color: #e0e0e0;
+    color: #1c1c1c;
+    border: none;
+    border-radius: 20px;
+    padding: 8px 15px;
+    font-weight: 500;
+}
+
+/* Profile Section */
+.profile-section h1 {
+    font-size: 2.5em;
+    margin: 10px 0;
+}
+
+.status-badge {
+    background-color: #38a169;
+    color: white;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 0.8em;
+    font-weight: 600;
+}
+
+.profile-actions {
+    margin-top: 20px;
+}
+
+.email-me-btn, .copy-email-btn {
+    border: none;
+    padding: 12px 20px;
+    border-radius: 10px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.email-me-btn {
+    background-color: #4a90e2;
+    color: white;
+}
+
+.copy-email-btn {
+    background-color: #e0e0e0;
+    color: #1c1c1c;
+    margin-left: 10px;
+}
+
+/* Projects Section */
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.section-header h2 {
+    margin: 0;
+}
+
+.section-header a {
+    color: #4a90e2;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.project-item {
+    display: flex;
+    align-items: center;
+    background-color: #e0e0e0;
+    border-radius: 10px;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+.project-icon {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+    color: white;
+    font-size: 1.2em;
+    margin-right: 15px;
+}
+
+.project-icon.rect-bg { background-color: #5d5dff; }
+.project-icon.morva-bg { background-color: #8e44ad; }
+.project-icon.simply-bg { background-color: #e74c3c; }
+
+.project-info {
+    flex-grow: 1;
+}
+
+/* Right Sidebar Cards */
+.card h2 {
+    font-size: 1.5em;
+    margin-top: 10px;
+}
+
+.profile-image-container {
+    text-align: center;
+}
+
+.profile-image {
+    width: 150px; /* Increased width to make the image bigger */
+    height: auto; /* Removed fixed height to prevent distortion */
+    border-radius: 0; /* Removed border-radius for a square shape */
+}
+
+.action-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.action-buttons button {
+    background: none;
+    border: 1px solid #555;
+    color: #1c1c1c;
+    padding: 10px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.social-icons {
+    margin-top: 10px;
+}
+
+.products-description {
+    color: #666;
+}
+
+
+
+
+
+
+
+
+/* ... (Your existing CSS code) ... */
+
+/* --- Animated Text CSS --- */
+
+.content {
+  margin-top: 20px; /* Adjust spacing below the image */
+  height: 50px;
+  overflow:hidden;
+  font-family: 'Inter', sans-serif; /* Using your existing font */
+  font-size: 24px; /* Adjusted font size for better fit */
+  line-height: 40px;
+  color: #1c1c1c; /* Changed to dark text color */
+}
+
+.content__container {
+  font-weight: 600;
+  overflow: hidden;
+  height: 40px;
+  padding: 0 40px;
+  position: relative; /* Added relative positioning for pseudo-elements */
+}
+
+.content__container:before {
+  content: '[';
+  left: 0;
+  position: absolute; /* Added positioning */
+  top: 0;
+  color: #4a90e2; /* Changed color to match your theme */
+  font-size: 42px;
+  line-height: 40px;
+  animation-name: opacity;
+  animation-duration: 2s;
+  animation-iteration-count: infinite;
+}
+
+.content__container:after {
+  content: ']';
+  position: absolute;
+  right: 0;
+  top: 0;
+  color: #4a90e2; /* Changed color to match your theme */
+  font-size: 42px;
+  line-height: 40px;
+  animation-name: opacity;
+  animation-duration: 2s;
+  animation-iteration-count: infinite;
+}
+
+.content__container__text {
+  display: inline;
+  float: left;
+  margin: 0;
+}
+
+.content__container__list {
+  margin-top: 0;
+  padding-left: 110px;
+  text-align: left;
+  list-style: none;
+  animation-name: change;
+  animation-duration: 10s;
+  animation-iteration-count: infinite;
+}
+
+.content__container__list__item {
+  line-height: 40px;
+  margin: 0;
+}
+
+/* Keyframes for the animation */
+@keyframes opacity {
+  0%, 100% {opacity:0;}
+  50% {opacity:1;}
+}
+
+@keyframes change {
+  0%, 12.66%, 100% {transform:translate3d(0,0,0);}
+  16.66%, 29.32% {transform:translate3d(0,-25%,0);}
+  33.32%,45.98% {transform:translate3d(0,-50%,0);}
+  49.98%,62.64% {transform:translate3d(0,-75%,0);}
+  66.64%,79.3% {transform:translate3d(0,-50%,0);}
+  83.3%,95.96% {transform:translate3d(0,-25%,0);}
+}
+
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f0f0f0;
+    color: #1c1c1c;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.animated-background {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #111;
+    z-index: -1;
+    overflow: hidden;
+}
+
+.main-container {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    position: relative;
+    z-index: 1;
+}
+
+/* --- Animated Background CSS --- */
+
+.paces {
+	margin: 0;
+	padding: 0;
+	list-style-type: none;
+	position: relative;
+	width: 90%;
+	max-width: 35em;
+	margin: auto;
+	padding-top: 100%;
+}
+.pace {
+    font-size: 90%;
+	position: absolute;
+	left: 0;
+	top: 0;
+	right: 0;
+	bottom: 0;
+	padding: 0.5em;
+	text-align: center;
+	border: 1px solid #fff;
+	border-radius: 60%;
+	background-color: rgba(255, 255, 255, 0.005);
+    filter: blur(2px);
+	transition: all ease-in-out 0.2s;
+}
+
+.pace .quote {
+    opacity: 0;
+    margin: 0;
+    padding: 0;
+    color: #fff;
+    hyphens: auto;
+    z-index: 100;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.pace:hover,
+.pace:focus,
+.pace:active {
+	cursor: grabbing;
+	background-color: #111;
+	color: #111;
+	animation: none !important;
+}
+
+.pace:hover .quote {
+	opacity: 1;
+}
+
+.pace.js {
+	margin: 5%;
+	animation: 60s infinite linear rotate;
+	box-shadow: 0 0 1em #fff;
+}
+.pace.css {
+	margin: 10%;
+	animation: 90s infinite linear rotate;
+    box-shadow: 0 0 1em #fff;
+}
+.pace.html {
+	margin: 15%;
+	animation: 120s infinite linear rotate;
+    box-shadow: 0 0 1em #fff;
+}
+.pace.url {
+	margin: 20%;
+	animation: 150s infinite linear rotate;
+    box-shadow: 0 0 1em #fff;
+}
+.pace.http {
+	margin: 25%;
+	animation: 180s infinite linear rotate;
+    box-shadow: 0 0 1em #fff;
+}
+.pace.tcpip {
+	margin: 30%;
+	animation: 210s infinite linear rotate;
+    box-shadow: 0 0 1em #fff;
+}
+
+/* Keyframes for the animation */
+@keyframes rotate {
+	from {
+		transform: rotate(0deg);
+	}
+	to {
+		transform: rotate(360deg);
+	}
+}
